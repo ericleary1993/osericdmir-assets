@@ -1,0 +1,2 @@
+# osericdmir-assets
+Logo
